@@ -13,6 +13,12 @@
   display: grid;
 }
 
+.person {
+  background-color: #fff;
+  border-radius: 10px;
+  transition: background-color .3s, transform .5s;
+}
+
 .person__photo {
   position: relative;
 }
@@ -22,6 +28,7 @@
   justify-content: center;
   width: 200px;
   height: 200px;
+  transition: border-radius .5s;
   display: grid;
 }
 
@@ -51,7 +58,26 @@
 }
 
 .person__extra {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
   display: none;
+}
+
+.person:hover {
+  cursor: pointer;
+  background-color: #eee;
+  border-radius: 10px;
+  transition-delay: 0s, 1s;
+  transform: scale(1.2);
+}
+
+.img:hover {
+  border-radius: 60px;
+  transition-delay: 1s;
+}
+
+.person__extra:hover {
+  display: block;
 }
 
 @media (width >= 750px) {
